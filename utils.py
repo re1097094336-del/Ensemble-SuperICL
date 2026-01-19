@@ -18,9 +18,10 @@ def get_model(llm):
     )
     tokenizer.pad_token = tokenizer.eos_token
     model = AutoModelForCausalLM.from_pretrained(
-        llm, trust_remote_code=True, device_map="cuda",
+        llm, trust_remote_code=True, 
+        device_map="auto",
         torch_dtype=torch.bfloat16,
-        load_in_8bit=True
+        load_in_4bit=True
     )
 
     return tokenizer, model

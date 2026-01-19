@@ -1,0 +1,35 @@
+# ===== Python =====
+__pycache__/
+.py[cod]
+
+# ===== Conda / venv =====
+.env
+.venv
+conda/
+miniconda/
+
+# ===== Logs & outputs =====
+logs/
+outputs/
+runs/
+
+# ===== Data =====
+data/
+dataset/
+datasets/
+
+# ===== Models / checkpoints =====
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# ===== Cache =====
+.cache/
+.huggingface/
+.modelscope/
+
+# ===== OS =====
+.DS_Store
+
